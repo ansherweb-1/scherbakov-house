@@ -377,7 +377,25 @@ strong {
   font-size: 1.16rem;
   font-weight: 300;
   color: var(--ivory-soft);
-  margin-bottom: 36px;
+  margin-bottom: 28px;
+}
+
+.hero__second {
+  margin: 8px 0 32px;
+  padding: 22px 0 22px 22px;
+  border-left: 2px solid var(--gold-dim);
+}
+
+.hero__second h2 {
+  font-size: clamp(1.55rem, 2.6vw, 2.15rem);
+  margin-bottom: 12px;
+}
+
+.hero__second p {
+  margin: 0;
+  max-width: 36em;
+  color: var(--ivory-soft);
+  font-size: 1.02rem;
 }
 
 .hero__actions {

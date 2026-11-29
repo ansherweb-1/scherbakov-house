@@ -368,8 +368,12 @@ strong {
 
 .hero h1 {
   margin-bottom: 22px;
-  text-wrap: balance;
-  font-size: clamp(2.35rem, 4.6vw, 3.75rem);
+  font-size: clamp(2.15rem, 4.2vw, 3.45rem);
+}
+
+.hero__line {
+  display: block;
+  white-space: nowrap;
 }
 
 .hero__lead {
@@ -1506,6 +1510,15 @@ strong {
   .hero {
     padding: calc(var(--header-h) + 24px) 0 56px;
     min-height: auto;
+  }
+
+  .hero__line {
+    white-space: normal;
+    display: inline;
+  }
+
+  .hero__line + .hero__line::before {
+    content: " ";
   }
 
   .hero__lead {

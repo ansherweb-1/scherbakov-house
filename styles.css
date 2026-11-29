@@ -454,6 +454,14 @@ strong {
   min-width: 0;
 }
 
+.hero__second-sub {
+  margin: -4px 0 18px;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.35;
+  color: var(--gold-bright);
+}
+
 .hero__second h2 {
   font-size: clamp(1.45rem, 2.4vw, 1.95rem);
   margin-bottom: 12px;

@@ -877,6 +877,7 @@ strong {
 .project-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   background: var(--bg-2);
   border: 1px solid var(--line-soft);
   border-radius: 22px;

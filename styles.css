@@ -858,11 +858,19 @@ strong {
 }
 
 .winter__points li {
-  padding: 22px 24px;
-  border-radius: 14px;
+  padding: 26px 28px;
+  border-radius: 16px;
   border: 1px solid var(--line-soft);
-  background: rgba(12, 14, 20, 0.38);
+  background: rgba(12, 14, 20, 0.45);
+  backdrop-filter: blur(12px);
   color: var(--ivory-soft);
+  transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+}
+
+.winter__points li:hover {
+  border-color: var(--gold-dim);
+  transform: translateY(-3px);
+  background: rgba(12, 14, 20, 0.58);
 }
 
 .winter__points strong {

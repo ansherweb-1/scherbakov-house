@@ -1305,6 +1305,19 @@ strong {
   color: var(--muted);
 }
 
+.footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  width: 100%;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.footer__legal a {
+  color: var(--gold-bright);
+}
+
 /* Reveal */
 .reveal {
   opacity: 0;

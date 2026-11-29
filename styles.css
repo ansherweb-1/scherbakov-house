@@ -914,6 +914,19 @@ strong {
   transform: scale(1.03);
 }
 
+.project-card__viz {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(240, 233, 222, 0.8);
+  background: rgba(10, 8, 7, 0.55);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
 .project-card__tag {
   position: absolute;
   top: 16px;

@@ -106,4 +106,14 @@
       field.addEventListener("input", () => field.classList.remove("is-invalid"));
     });
   }
+
+  // Yandex Metrika goals: call / message
+  document.querySelectorAll("[data-goal]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const goal = el.getAttribute("data-goal");
+      if (goal && typeof ym === "function") {
+        ym(114764592, "reachGoal", goal);
+      }
+    });
+  });
 })();
